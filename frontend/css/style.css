@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.container {
+  background: #fff;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px;
+}
+
+form button {
+  padding: 10px;
+  background: #00bcd4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+button.edit {
+  background: #ffc107;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
+
+button.delete {
+  background: #f44336;
+  border: none;
+  padding: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+button.edit {
+  margin-right: 5px;
+}
+#searchInput {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
